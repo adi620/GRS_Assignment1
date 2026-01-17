@@ -1,0 +1,6 @@
+Linux 6.6.87.2-microsoft-standard-WSL2 (AadiMalik) 	01/17/26 	_x86_64_	(12 CPU)
+
+11:59:13      UID       PID   kB_rd/s   kB_wr/s kB_ccwr/s iodelay  Command
+11:59:14     1000      3627      0.00      0.00      0.00       0  time
+11:59:15     1000      3627      0.00      0.00      0.00       0  time
+Average:     1000      3627      0.00      0.00      0.00       0  time
